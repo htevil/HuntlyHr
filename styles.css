@@ -962,6 +962,7 @@ select option { color: var(--c-navy); }
     .mission-text { font-size: 3rem; }
 }
 @media (max-width: 768px) {
+    .hero { padding-top: calc(50px + var(--space-md)); } 
     section { padding: 3rem 20px;}
     .section-header { margin-bottom: 2rem; }
     .hero-container { grid-template-columns: 1fr; text-align: center; gap: 1.5rem; }
@@ -1024,6 +1025,8 @@ select option { color: var(--c-navy); }
         justify-content: center;
         align-items: center;
     }
+    .glass-card { padding: 1rem; }
+    .float-element { font-size: 0.6rem; }
     .talent-card {
         text-align: left;
         gap: 0.5rem;

@@ -30,9 +30,9 @@ export default function Footer({ onOpenCareers }) {
                             </a>
                         </li>
                         <li>
-                            <a href="tel:+910000000000" className="contact-link">
+                            <a href="tel:+919696509578" className="contact-link">
                                 <div className="icon-wrapper"><Phone size={16} /></div>
-                                <span>+91 XXXXX XXXXX</span>
+                                <span>+91 96965 09578</span>
                             </a>
                         </li>
                     </ul>
