@@ -1,0 +1,14 @@
+# robots.txt - control search engine crawling
+# Update the Sitemap URL to your site root (replace example.com)
+
+User-agent: *
+Disallow: /backend/
+Disallow: /node_modules/
+Allow: /
+
+# Sitemap location (replace with your real domain)
+Sitemap: https://example.com/sitemap.xml
+
+# Notes:
+# - Keep disallowed paths small and specific.
+# - Remove or adjust Disallow rules for pages you want indexed.
